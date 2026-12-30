@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+ <title>HORIZON University</title>
+ <style>
+ body {
+ background-color: #f0f4f8;
+ font-family: Arial, sans-serif;
+ text-align: center;
+ }
+ h1 {
+ color: darkblue;
+ }
+ p {
+ color: gray;
+ font-size: 18px;
+ }
+ img {
+ width: 400px;
+ max-width: 90%;
+ border-radius: 15px;
+ }
+ a {
+ background-color: darkblue;
+ color: white;
+ padding: 10px 20px;
+ text-decoration: none;
+ border-radius: 5px;
+ margin: 5px;
+    }
+a:hover {
+ background-color: orange;
+ }
+ </style>
+</head>
+<body>
+ <h1>Welcome to HORIZON University</h1>
+ <p>This is our first Django website.</p>
+ <img src="{% static 'images/university.png' %}"
+ alt="University image">
+ <br><br>
+ <a href="/">Home</a>
+ <a href="/about/">About</a>
+ <a href="/contact/">Contact</a>  
+ <a href="/teachers/">Teachers</a>
+ <a href="/students/">Students</a> 
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Teachers</title>
+</head>
+<body>
+ <h1>Teacher List</h1>
+<table border="1">
+ <tr>
+ <th>Name</th>
+ <th>Department</th>
+ <th>Experience</th>
+ </tr>
+ {% for teacher in teachers %}
+ <tr>
+ <td>{{ teacher.name }}</td>
+ <td>{{ teacher.department }}</td>
+ <td>{{ teacher.experience }}</td>
+ </tr>
+ {% endfor %}
+</table>
+
+</body>
+</html>
