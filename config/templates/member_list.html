@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Members</h1>
+{% for message in messages %}<p style="color:green">{{ message }}</p>{% endfor %}
+<p><a href="{% url 'register' %}">+ Add a member</a></p>
+<table border="1" cellpadding="8">
+ {% for m in members %}
+ <tr>
+ <td>{% if m.picture %}<img src="{{ m.picture.url }}" width="48">{% endif %}</td>
+ <td>{{ m.full_name }}</td>
+ <td>{{ m.email }}</td>
+ <td>
+ <a href="{% url 'member_edit' m.pk %}">Modify</a> |
+ <a href="{% url 'member_delete' m.pk %}">Delete</a>
+ </td>
+ </tr>
+ {% empty %}
+ <tr><td>No member yet.</td></tr>
+ {% endfor %}
+</table>
+
+</body>
+</html>
